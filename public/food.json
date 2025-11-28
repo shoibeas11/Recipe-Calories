@@ -1,0 +1,62 @@
+[
+  {
+    "recipe_image": "https://i.ibb.co.com/7J9rv13G/front-view-delicious-meat-soup-with-greens-potatoes-dark-desk-sauce-meat-food.jpg",
+    "recipe_id": 1,
+    "recipe_name": "Grilled Chicken",
+    "short_description": "Juicy grilled chicken seasoned with herbs and spices.",
+    "ingredients": [
+      "550 g chicken",
+      "2 tbsp olive oil",
+      "1 tsp black pepper",
+      "1 tsp salt",
+      "1 tbsp lemon juice"
+    ],
+    "preparing_time": 30,
+    "calories": 320
+  },
+  {
+    "recipe_image": "https://i.ibb.co.com/yncgYgJZ/top-close-up-view-chicken-chicken-wings-potatoes-onion-herbs-vegetables-sauce-fork-knife.jpg",
+    "recipe_id": 2,
+    "recipe_name": "Beef Curry",
+    "short_description": "Spicy and flavorful beef curry cooked with aromatic spices.",
+    "ingredients": [
+      "600 g beef",
+      "120 ml coconut milk",
+      "2 tbsp curry powder",
+      "1 onion chopped",
+      "2 tomatoes diced"
+    ],
+    "preparing_time": 45,
+    "calories": 480
+  },
+  {
+    "recipe_image": "https://i.ibb.co.com/XkW3yQVX/top-view-fast-food-mix-mozzarella-sticks-club-sandwich-hamburger-mushroom-pizza-caesar-shrimp-salad.jpg",
+    "recipe_id": 3,
+    "recipe_name": "Pasta Alfredo",
+    "short_description": "Creamy Alfredo pasta with parmesan cheese and garlic.",
+    "ingredients": [
+      "300 g pasta",
+      "200 ml heavy cream",
+      "2 tbsp butter",
+      "3 cloves garlic",
+      "80 g parmesan cheese"
+    ],
+    "preparing_time":25,
+    "calories": 450
+  },
+  {
+    "recipe_image": "https://i.ibb.co.com/XkW3yQVX/top-view-fast-food-mix-mozzarella-sticks-club-sandwich-hamburger-mushroom-pizza-caesar-shrimp-salad.jpg",
+    "recipe_id": 4,
+    "recipe_name": "Vegetable Fried Rice",
+    "short_description": "Healthy fried rice mixed with fresh vegetables.",
+    "ingredients": [
+      "300 g rice",
+      "1 cup mixed vegetables",
+      "2 eggs",
+      "2 tbsp soy sauce",
+      "1 tbsp sesame oil"
+    ],
+    "preparing_time": 20,
+    "calories": 290
+  }
+]
